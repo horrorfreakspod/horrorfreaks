@@ -382,6 +382,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .frow dd { margin: 0; }
 .cast { display: grid; gap: 3px; }
 .cast em { font-style: normal; color: var(--dust); }
+.frow.ww dd { display: grid; gap: 3px; }
+.ww-row { display: grid; grid-template-columns: 4.2em minmax(0, 1fr); align-items: baseline; }
+.ww-row b { display: block; font-family: var(--f-mono); font-weight: 600; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sticker); }
+.ww-asof { letter-spacing: 0.04em; text-transform: none; opacity: 0.75; margin-left: 4px; }
+.ww-more { justify-self: start; margin-top: 2px; font-size: 0.8rem; color: var(--sticker); }
+.ww-more:hover { color: var(--bone); }
 @media (max-width: 600px) {
   .feature { grid-template-columns: minmax(0, 1fr); }
   .feature .tape { aspect-ratio: 4 / 3; border-right: 0; border-bottom: 1px solid var(--line); }
@@ -904,6 +910,7 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
               <div class="frow"><dt>Running time</dt><dd>85 min</dd></div>
               <div class="frow"><dt>Rated</dt><dd><span class="rating">NR</span> Released unrated</dd></div>
               <div class="frow"><dt>Directed by</dt><dd>Damien Leone</dd></div>
+              <div class="frow ww"><dt>Where to watch <span class="ww-asof">US · Dec 2026</span></dt><dd><span class="ww-row"><b>Stream</b> Peacock · Prime Video · fuboTV</span><span class="ww-row"><b>Free</b> Tubi · Pluto TV · Plex</span><span class="ww-row"><b>Rent</b> Prime Video · Apple TV · Fandango at Home</span><a class="ww-more" href="https://www.justwatch.com/us/movie/terrifier" target="_blank" rel="noopener">More options &amp; latest availability&nbsp;→</a></dd></div>
               <div class="frow"><dt>Cast</dt><dd class="cast">
                 <span>Jenna Kanell <em>as Tara Heyes</em></span>
                 <span>Samantha Scaffidi <em>as Victoria Heyes</em></span>
@@ -929,6 +936,7 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
               <div class="frow"><dt>Running time</dt><dd>102 min</dd></div>
               <div class="frow"><dt>Rated</dt><dd><span class="rating">NR</span> Released unrated</dd></div>
               <div class="frow"><dt>Directed by</dt><dd>Macon Blair</dd></div>
+              <div class="frow ww"><dt>Where to watch <span class="ww-asof">US · Dec 2026</span></dt><dd><span class="ww-row"><b>Stream</b> Prime Video · Screambox · Midnight Pulp</span><span class="ww-row"><b>Rent</b> Prime Video · Apple TV · Fandango at Home</span><a class="ww-more" href="https://www.justwatch.com/us/movie/the-toxic-avenger-2025" target="_blank" rel="noopener">More options &amp; latest availability&nbsp;→</a></dd></div>
               <div class="frow"><dt>Cast</dt><dd class="cast">
                 <span>Peter Dinklage <em>as Winston Gooze / Toxie</em></span>
                 <span>Jacob Tremblay <em>as Wade</em></span>
@@ -954,6 +962,7 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
               <div class="frow"><dt>Running time</dt><dd>89 min</dd></div>
               <div class="frow"><dt>Rated</dt><dd><span class="rating">R</span> Rated R</dd></div>
               <div class="frow"><dt>Directed by</dt><dd>Rob Zombie</dd></div>
+              <div class="frow ww"><dt>Where to watch <span class="ww-asof">US · Dec 2026</span></dt><dd><span class="ww-row"><b>Stream</b> MovieSphere+ (Prime Video channel)</span><span class="ww-row"><b>Free</b> Tubi</span><span class="ww-row"><b>Rent</b> Prime Video · Apple TV · Fandango at Home</span><a class="ww-more" href="https://www.justwatch.com/us/movie/house-of-1000-corpses" target="_blank" rel="noopener">More options &amp; latest availability&nbsp;→</a></dd></div>
               <div class="frow"><dt>Cast</dt><dd class="cast">
                 <span>Sid Haig <em>as Captain Spaulding</em></span>
                 <span>Bill Moseley <em>as Otis B. Driftwood</em></span>
@@ -980,6 +989,7 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
               <div class="frow"><dt>Running time</dt><dd>106 min</dd></div>
               <div class="frow"><dt>Rated</dt><dd><span class="rating">PG</span> Rated PG</dd></div>
               <div class="frow"><dt>Directed by</dt><dd>Joe Dante</dd></div>
+              <div class="frow ww"><dt>Where to watch <span class="ww-asof">US · Dec 2026</span></dt><dd><span class="ww-row"><b>Stream</b> HBO Max</span><span class="ww-row"><b>Rent</b> Prime Video · Apple TV · Fandango at Home</span><a class="ww-more" href="https://www.justwatch.com/us/search?q=Gremlins%201984" target="_blank" rel="noopener">More options &amp; latest availability&nbsp;→</a></dd></div>
               <div class="frow"><dt>Cast</dt><dd class="cast">
                 <span>Zach Galligan <em>as Billy Peltzer</em></span>
                 <span>Phoebe Cates <em>as Kate Beringer</em></span>
@@ -1006,6 +1016,7 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
               <div class="frow"><dt>Running time</dt><dd>98 min</dd></div>
               <div class="frow"><dt>Rated</dt><dd><span class="rating">PG-13</span> Rated PG-13</dd></div>
               <div class="frow"><dt>Directed by</dt><dd>Michael Dougherty</dd></div>
+              <div class="frow ww"><dt>Where to watch <span class="ww-asof">US · Dec 2026</span></dt><dd><span class="ww-row"><b>Stream</b> Peacock · Prime Video</span><span class="ww-row"><b>Free</b> Xumo Play</span><span class="ww-row"><b>Rent</b> Prime Video · Apple TV · Fandango at Home</span><a class="ww-more" href="https://www.justwatch.com/us/movie/krampus" target="_blank" rel="noopener">More options &amp; latest availability&nbsp;→</a></dd></div>
               <div class="frow"><dt>Cast</dt><dd class="cast">
                 <span>Adam Scott <em>as Tom Engel</em></span>
                 <span>Toni Collette <em>as Sarah Engel</em></span>
