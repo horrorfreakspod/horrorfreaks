@@ -277,6 +277,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .feature.krampus .now-head { color: #9fdcff; }
 .feature.krampus .drops { background: #9fdcff; color: #06192a; box-shadow: 3px 3px 0 #12324a, 0 0 18px rgba(159,220,255,0.4); }
 .tape.cover > .out-now.stamp-krampus.neon { -webkit-mask-image: none; mask-image: none; opacity: 1; animation: stamp .45s cubic-bezier(.2,1.6,.4,1) both, neon-buzz-green 13s linear 1s infinite; }
+.feature.blackxmas { border-color: #b8274f; }
+.feature.blackxmas .tape.next { border-right: 1px solid #4a1020; }
+.feature.blackxmas .now-head { color: #ff6f92; }
+.out-now.stamp-blackxmas { color: #ff6f92; border-color: #ff6f92; outline-color: #ff6f92; }
+.feature.blackxmas .tape.cover .t { text-shadow: 3px 3px 0 #3d0414, 0 0 16px rgba(224,49,95,0.55), 0 2px 10px rgba(0,0,0,0.85); }
+.feature.blackxmas .drops { background: #ff6f92; color: #2a0510; box-shadow: 3px 3px 0 #3d0414, 0 0 18px rgba(255,111,146,0.4); }
 .tape.mystery { border-style: dashed; border-color: #6b3a8a; }
 .tape.mystery .t { font-family: var(--f-display); font-weight: 400; font-size: 2.6rem; color: #d9b8ff; letter-spacing: 0.12em; text-shadow: 0 0 6px #b06cff, 0 0 18px rgba(176,108,255,0.6), 2px 2px 0 #1a0826; animation: mystery-pulse 3.2s ease-in-out infinite; }
 .tape.mystery .t small { font-family: var(--f-mono, monospace); color: #b9a3cc; text-shadow: none; letter-spacing: 0.04em; }
@@ -525,10 +531,13 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .tape.cover.has-poster > .out-now.stamp-corpse { --c: #ff9a3c; color: #fff0dc; }
 .tape.cover.has-poster > .out-now.stamp-gremlin { --c: #5ff2dd; color: #e8fffb; }
 .tape.cover.has-poster > .out-now.stamp-krampus { --c: #9fdcff; color: #f0faff; }
+.tape.cover.has-poster > .out-now.stamp-blackxmas { --c: #ff4f7b; color: #fff0f3; }
 @media (min-width: 601px) { .feature.feature .tape.cover.has-poster > .out-now.out-now { font-size: 1.3rem; left: auto; right: 14px; bottom: 14px; justify-self: end; transform-origin: right bottom; } }
 .feature.feature .tape.cover.has-poster > .out-now.out-now:not(.stamp-toxic):not(.stamp-corpse):not(.stamp-gremlin) { bottom: 25%; }
 .feature.feature .tape.cover.has-poster > .out-now.out-now.stamp-gremlin { bottom: 36%; }
 .feature.feature .tape.cover.has-poster > .out-now.out-now.stamp-krampus { bottom: 34%; }
+.feature.feature .tape.cover.has-poster > .out-now.out-now.stamp-blackxmas { position: absolute; top: auto; bottom: 9%; left: auto; right: 14px; justify-self: end; align-self: end; transform-origin: right bottom; }
+.feature.blackxmas .tape.cover.has-poster > .ep { position: absolute; left: 14px; bottom: 14px; top: auto; margin: 0; }
 .tape.cover .t { font-size: 1.9rem; color: #f3ece0; text-shadow: 0 2px 10px rgba(0,0,0,0.85); }
 .tape.cover .t small { color: #d6cbb8; text-shadow: 0 1px 6px rgba(0,0,0,0.9); }
 .tape.next { border-color: var(--blood); background: linear-gradient(180deg, #3a1411, var(--sleeve)); }
@@ -982,12 +991,12 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
           <div class="tape next cover has-poster">
             <img class="poster" src="img/poster-gremlins.jpg" alt="Gremlins (1984) movie poster" width="478" height="752" loading="lazy" decoding="async">
             <span class="ep">Episode 04</span>
-            <span class="t">Gremlins<small>1984 · Out 11/30/26</small></span>
-            <span class="out-now stamp-gremlin neon">Now<br>playing!!!</span>
+            <span class="t">Gremlins<small>1984 · Joe Dante</small></span>
+            <span class="out-now stamp-gremlin">Out<br>now!!</span>
           </div>
           <div class="feat-info">
-            <span class="label now-head">Now playing</span>
-            <span class="drops">Out now <time datetime="2026-11-30">11/30/26</time></span>
+            <span class="label now-head">Out now</span>
+            <span class="drops">Dropped <time datetime="2026-11-30">11/30/26</time></span>
             <div class="ep-btns"><a class="btn listen-ep" href="#listen">Listen anywhere&nbsp;↓</a><button type="button" class="btn ghost trailer-btn" data-yt="XBEVwaJEgaA" data-title="Gremlins (1984)">▶&nbsp;Watch trailer</button></div>
             <dl>
               <div class="frow"><dt>Running time</dt><dd>106 min</dd></div>
@@ -1009,12 +1018,12 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
           <div class="tape next cover has-poster">
             <img class="poster" src="img/poster-krampus.jpg" alt="Krampus (2015) movie poster" width="600" height="874" loading="lazy" decoding="async">
             <span class="ep">Episode 05</span>
-            <span class="t">Krampus<small>2015 · Michael Dougherty</small></span>
-            <span class="out-now stamp-krampus">Up<br>next!!</span>
+            <span class="t">Krampus<small>2015 · Out 12/7/26</small></span>
+            <span class="out-now stamp-krampus neon">Now<br>playing!!!</span>
           </div>
           <div class="feat-info">
-            <span class="label now-head">Coming next</span>
-            <span class="drops">Drops <time datetime="2026-12-07">12/7/26</time></span>
+            <span class="label now-head">Now playing</span>
+            <span class="drops">Out now <time datetime="2026-12-07">12/7/26</time></span>
             <div class="ep-btns"><a class="btn listen-ep" href="#listen">Listen anywhere&nbsp;↓</a><button type="button" class="btn ghost trailer-btn" data-yt="h6cVyoMH4QE" data-title="Krampus (2015)">▶&nbsp;Watch trailer</button></div>
             <dl>
               <div class="frow"><dt>Running time</dt><dd>98 min</dd></div>
@@ -1032,13 +1041,40 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
             </dl>
           </div>
         </article>
+        <article class="feature blackxmas">
+          <div class="tape next cover has-poster">
+            <img class="poster" src="img/poster-black-christmas.jpg" alt="Black Christmas (1974) movie poster" width="600" height="900" loading="lazy" decoding="async">
+            <span class="ep">Episode 06</span>
+            <span class="t">Black Christmas<small>1974 · Bob Clark</small></span>
+            <span class="out-now stamp-blackxmas">Up<br>next!!</span>
+          </div>
+          <div class="feat-info">
+            <span class="label now-head">Coming next</span>
+            <span class="drops">Drops <time datetime="2026-12-14">12/14/26</time></span>
+            <div class="ep-btns"><a class="btn listen-ep" href="#listen">Listen anywhere&nbsp;↓</a><button type="button" class="btn ghost trailer-btn" data-yt="k6JuJHmVsh4" data-title="Black Christmas (1974)">▶&nbsp;Watch trailer</button></div>
+            <dl>
+              <div class="frow"><dt>Running time</dt><dd>98 min</dd></div>
+              <div class="frow"><dt>Rated</dt><dd><span class="rating">R</span> Rated R</dd></div>
+              <div class="frow"><dt>Directed by</dt><dd>Bob Clark</dd></div>
+              <div class="frow ww"><dt>Where to watch <span class="ww-asof">US · Dec 2026</span></dt><dd><span class="ww-row"><b>Stream</b> Peacock · Shudder · Prime Video</span><span class="ww-row"><b>Free</b> Tubi · Pluto TV · The Roku Channel</span><span class="ww-row"><b>Rent</b> Prime Video · Apple TV · Fandango at Home</span><a class="ww-more" href="https://www.justwatch.com/us/search?q=Black%20Christmas%201974" target="_blank" rel="noopener">More options &amp; latest availability&nbsp;→</a></dd></div>
+              <div class="frow"><dt>Cast</dt><dd class="cast">
+                <span>Olivia Hussey <em>as Jess Bradford</em></span>
+                <span>Keir Dullea <em>as Peter Smythe</em></span>
+                <span>Margot Kidder <em>as Barb Coard</em></span>
+                <span>John Saxon <em>as Lt. Ken Fuller</em></span>
+                <span>Andrea Martin <em>as Phyl</em></span>
+                <span>Marian Waldman <em>as Mrs. Mac</em></span>
+              </dd></div>
+            </dl>
+          </div>
+        </article>
         <div class="tape mystery">
-          <span class="ep">Episode 06</span>
-          <span class="t">???<small>Drops Mon 12/14/26</small></span>
+          <span class="ep">Episode 07</span>
+          <span class="t">???<small>Drops Mon 12/21/26</small></span>
           <span class="sticker tag">Coming soon</span>
         </div>
         <div class="tape">
-          <span class="ep">Episode 07</span>
+          <span class="ep">Episode 08</span>
           <span class="t">Movie title<small>To be announced</small></span>
           <span class="sticker tag dim">Reserved</span>
         </div>
@@ -1199,7 +1235,8 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
     blood: { ink: ['#7d0f0b', '#9e1b16', '#5c0906'], light: '#3b3532', glow: null },
     toxic: { ink: ['#4c8a0e', '#86d61f', '#2d5507'], light: '#26301c', glow: 'rgba(134,214,31,0.28)', bubble: '160,235,60' },
     corpse: { ink: ['#8a3b0a', '#e07b22', '#5a2606'], light: '#33231a', glow: 'rgba(224,123,34,0.26)', bubble: '245,160,80' },
-    gremlin: { ink: ['#0e5a52', '#2bb5a3', '#063a35'], light: '#16302d', glow: 'rgba(43,181,163,0.26)', bubble: '110,225,205' }
+    gremlin: { ink: ['#0e5a52', '#2bb5a3', '#063a35'], light: '#16302d', glow: 'rgba(43,181,163,0.26)', bubble: '110,225,205' },
+    blackxmas: { ink: ['#7a0a2a', '#e0315f', '#3d0414'], light: '#2a1016', glow: 'rgba(224,49,95,0.26)', bubble: '255,120,150' }
   };
   function paint(c) {
     var pal = PAL[c.getAttribute('data-palette')] || PAL.blood;
