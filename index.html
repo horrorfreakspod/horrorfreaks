@@ -276,6 +276,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .feature.krampus .tape.next { border-right: 1px solid #23435a; }
 .feature.krampus .now-head { color: #9fdcff; }
 .feature.krampus .drops { background: #9fdcff; color: #06192a; box-shadow: 3px 3px 0 #12324a, 0 0 18px rgba(159,220,255,0.4); }
+.tape.cover > .out-now.stamp-blackxmas.neon { -webkit-mask-image: none; mask-image: none; opacity: 1; animation: stamp .45s cubic-bezier(.2,1.6,.4,1) both, neon-buzz-green 13s linear 1s infinite; }
 .tape.cover > .out-now.stamp-krampus.neon { -webkit-mask-image: none; mask-image: none; opacity: 1; animation: stamp .45s cubic-bezier(.2,1.6,.4,1) both, neon-buzz-green 13s linear 1s infinite; }
 .feature.blackxmas { border-color: #b8274f; }
 .feature.blackxmas .tape.next { border-right: 1px solid #4a1020; }
@@ -379,7 +380,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   animation: stamp .45s cubic-bezier(.2,1.6,.4,1) both, neon-buzz-green 13s linear 1s infinite;
 }
 @keyframes neon-buzz-green { 0%, 70%, 71.5%, 73%, 100% { opacity: 1; } 71%, 72.5% { opacity: 0.3; } }
-@media (prefers-reduced-motion: reduce) { .drop-day.neon, .tape.cover > .out-now.stamp-toxic.neon, .tape.cover > .out-now.stamp-corpse.neon, .tape.cover > .out-now.stamp-gremlin.neon, .tape.cover > .out-now.stamp-krampus.neon, .tape.mystery .t { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .drop-day.neon, .tape.cover > .out-now.stamp-toxic.neon, .tape.cover > .out-now.stamp-corpse.neon, .tape.cover > .out-now.stamp-gremlin.neon, .tape.cover > .out-now.stamp-krampus.neon, .tape.cover > .out-now.stamp-blackxmas.neon, .tape.mystery .t { animation: none; } }
 @keyframes stamp { 0% { transform: rotate(-12deg) scale(1.9); opacity: 0.4; } 100% { transform: rotate(-12deg) scale(1); opacity: 0.92; } }
 @media (prefers-reduced-motion: reduce) { .out-now { animation: none; } }
 .frow { display: grid; gap: 2px; padding: 7px 0; border-bottom: 1px dashed var(--line); font-size: 0.86rem; line-height: 1.4; }
@@ -1018,12 +1019,12 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
           <div class="tape next cover has-poster">
             <img class="poster" src="img/poster-krampus.jpg" alt="Krampus (2015) movie poster" width="600" height="874" loading="lazy" decoding="async">
             <span class="ep">Episode 05</span>
-            <span class="t">Krampus<small>2015 · Out 12/7/26</small></span>
-            <span class="out-now stamp-krampus neon">Now<br>playing!!!</span>
+            <span class="t">Krampus<small>2015 · Michael Dougherty</small></span>
+            <span class="out-now stamp-krampus">Out<br>now!!</span>
           </div>
           <div class="feat-info">
-            <span class="label now-head">Now playing</span>
-            <span class="drops">Out now <time datetime="2026-12-07">12/7/26</time></span>
+            <span class="label now-head">Out now</span>
+            <span class="drops">Dropped <time datetime="2026-12-07">12/7/26</time></span>
             <div class="ep-btns"><a class="btn listen-ep" href="#listen">Listen anywhere&nbsp;↓</a><button type="button" class="btn ghost trailer-btn" data-yt="h6cVyoMH4QE" data-title="Krampus (2015)">▶&nbsp;Watch trailer</button></div>
             <dl>
               <div class="frow"><dt>Running time</dt><dd>98 min</dd></div>
@@ -1045,12 +1046,12 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
           <div class="tape next cover has-poster">
             <img class="poster" src="img/poster-black-christmas.jpg" alt="Black Christmas (1974) movie poster" width="600" height="900" loading="lazy" decoding="async">
             <span class="ep">Episode 06</span>
-            <span class="t">Black Christmas<small>1974 · Bob Clark</small></span>
-            <span class="out-now stamp-blackxmas">Up<br>next!!</span>
+            <span class="t">Black Christmas<small>1974 · Out 12/14/26</small></span>
+            <span class="out-now stamp-blackxmas neon">Out<br>now!!</span>
           </div>
           <div class="feat-info">
-            <span class="label now-head">Coming next</span>
-            <span class="drops">Drops <time datetime="2026-12-14">12/14/26</time></span>
+            <span class="label now-head">Out now</span>
+            <span class="drops">Out now <time datetime="2026-12-14">12/14/26</time></span>
             <div class="ep-btns"><a class="btn listen-ep" href="#listen">Listen anywhere&nbsp;↓</a><button type="button" class="btn ghost trailer-btn" data-yt="k6JuJHmVsh4" data-title="Black Christmas (1974)">▶&nbsp;Watch trailer</button></div>
             <dl>
               <div class="frow"><dt>Running time</dt><dd>98 min</dd></div>
