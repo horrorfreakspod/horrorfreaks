@@ -13,7 +13,7 @@ img{max-width:100%}
 <title>Horror Freaks</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nosifer&family=Creepster&family=Barlow+Condensed:wght@600;800&family=Libre+Franklin:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nosifer&family=Creepster&family=Anton&family=Barlow+Condensed:wght@600;800&family=Libre+Franklin:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
 <style>
 /* Layout: a late-night horror rental shelf — the page reads like a VHS sleeve, with tape-counter timestamps marking the episode run. Single deliberate dark look. */
 :root {
@@ -292,6 +292,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .tape.cover.wide-poster::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(to top, rgba(8,5,4,0.92) 0%, rgba(8,5,4,0.55) 30%, rgba(8,5,4,0) 55%); }
 .tape.cover.has-poster.wide-poster > .t { position: relative; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal; z-index: 1; color: #fff8e6; text-shadow: 3px 3px 0 #2a1d00, 0 0 18px rgba(255,201,61,0.5), 0 2px 10px rgba(0,0,0,0.9); }
 .feature.feature .tape.cover.has-poster.wide-poster > .out-now.out-now { position: absolute; top: 14px !important; bottom: auto !important; right: 14px !important; left: auto !important; justify-self: end; transform-origin: right top; }
+.tape.cover > .t.un-title { font-family: 'Anton', 'Barlow Condensed', Impact, sans-serif; font-weight: 400; text-transform: uppercase; line-height: 0.92; letter-spacing: 0.01em; font-size: clamp(2.3rem, 3.6vw, 3rem); text-shadow: 0 3px 0 rgba(0,0,0,0.55), 0 0 22px rgba(0,0,0,0.85); }
+.tape.cover > .t.un-title .u1, .tape.cover > .t.un-title .u2 { display: block; }
+.tape.cover > .t.un-title .u1 { color: #ffffff; }
+.tape.cover > .t.un-title .u2 { color: #e3262b; text-shadow: 0 3px 0 rgba(0,0,0,0.6), 0 0 16px rgba(227,38,43,0.45); }
+.tape.cover > .t.un-title small { font-family: var(--f-body, 'Libre Franklin', sans-serif); font-size: 0.85rem; line-height: 1.3; margin-top: 8px; letter-spacing: 0; text-transform: none; color: #f1e6d0; text-shadow: 0 1px 4px #000; }
+@media (max-width: 600px) { .tape.cover > .t.un-title { font-size: 3.1rem; } }
 .tape.cover.has-poster.wide-poster > .t.t { position: absolute; left: 16px; right: 16px; bottom: 16px; top: auto; margin: 0; }
 .tape.mystery { border-style: dashed; border-color: #6b3a8a; }
 .tape.mystery .t { font-family: var(--f-display); font-weight: 400; font-size: 2.6rem; color: #d9b8ff; letter-spacing: 0.12em; text-shadow: 0 0 6px #b06cff, 0 0 18px rgba(176,108,255,0.6), 2px 2px 0 #1a0826; animation: mystery-pulse 3.2s ease-in-out infinite; }
@@ -1083,7 +1089,7 @@ a, button, .platform.social, .deck { cursor: url("data:image/svg+xml,%3Csvg%20xm
           <div class="tape next cover has-poster wide-poster">
             <img class="poster" src="img/poster-unholy-night.jpg" alt="Unholy Night (2026) poster art" width="739" height="415" loading="lazy" decoding="async">
             <span class="ep">Episode 07</span>
-            <span class="t">Unholy Night<small>2026 · Michael Gabriele</small></span>
+            <span class="t un-title"><span class="u1">Unholy</span> <span class="u2">Night</span><small>2026 · Michael Gabriele</small></span>
             <span class="out-now stamp-unholy">Up<br>next!!</span>
           </div>
           <div class="feat-info">
